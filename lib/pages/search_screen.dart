@@ -93,7 +93,7 @@ class _SearchScreenState extends State<SearchScreen> {
                 },
               ),
             ],
-          ),
+          ), 
         ),
       ),
       body: Column(
